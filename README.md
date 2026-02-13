@@ -70,6 +70,7 @@ Streamlit (app.py)                        (consumo/visualização)
 
 ## Estrutura do repositório
 
+```text
 macrobr-case/
   app.py
   src/
@@ -83,7 +84,7 @@ macrobr-case/
     dashboard_relacoes.png
   requirements.txt
   README.md
-
+```
 ---
 
 ## Como rodar localmente
